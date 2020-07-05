@@ -2,7 +2,7 @@
 
 ***
 ## About
-Largely the same as a regular [Chaos::Texture](https://github.com/JJRWalker/ChaosEngine/wiki/Chaos::Texture)however this is used to specify areas on a sprite sheet, it does not currently support the Load and Unload functions or tiling however it is more efficient than using multiple single texture files.
+Largely the same as a regular [Chaos::Texture](https://github.com/JJRWalker/ChaosEngine/wiki/Chaos::Texture) however this is used to specify areas on a sprite sheet, it does not currently support the Load and Unload functions or tiling however it is more efficient than using multiple single texture files.
 ## Public functions
 | Return Type | Function  | Description |
 |---|---|---|
