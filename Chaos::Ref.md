@@ -1,0 +1,5 @@
+# Chaos::Ref
+
+Ref is simply a convenient template for creating shared pointers in Chaos, Accompanying it is the function CreateRef<Type>(arg), which will return a shared pointer of the type given using the arguments given in the constructor. 
+
+While this is easier than writing std::make_shared everywhere I am of two minds about forcing the user to use this instead of a standard raw pointer. If possible I'd like to make my API not include things that require the user to relearn standard C++ features with my wrapper around them. I feel a core part of the design philosophy is that it should be easy to use for people who already know C++ and they should not be hindered by an engine forcing them to do things in a certain way even if they are unsafe (such as the option to not free the memory if they want).
