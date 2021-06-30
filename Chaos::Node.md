@@ -12,7 +12,7 @@ Nodes are saved in level files as binary objects. The data layout of each type o
 
 The base node layout in the order they appear is as follows 
 
-## Version 0
+### Version 0
 
 | Data        | Description | Data type   | Size (bytes)|
 | ----------- | ----------- | ----------- | ----------- |
