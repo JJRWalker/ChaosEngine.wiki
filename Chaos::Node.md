@@ -17,6 +17,7 @@ The base node layout in the order they appear is as follows
 | Data        | Description | Data type   | Size (bytes)|
 | ----------- | ----------- | ----------- | ----------- |
 | Version  | Used to determine how a node should be loaded back in later | uint32_t | 4 |
+| Type | Used to determine which type of node to initialise on load | uint32_t | 4 |
 | Name Size | The length of the string used to store the display name of the node | size_t |  8 |
 | Name   | The string for the name of the node itself | char[] | Name Size (variable) |
 | ID | The ID corresponds to the x position in the level node array | uint32_t | 4 |
